@@ -1,0 +1,1 @@
+_Laravel is a trademark of Taylor Otwell. Copyright © Taylor Otwell._
