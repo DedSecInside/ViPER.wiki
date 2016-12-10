@@ -1,1 +1,1 @@
-_Laravel is a trademark of Taylor Otwell. Copyright © Taylor Otwell._
+_ViPER is a trademark of DedSec Inside. Copyright © DedSec Inside._
