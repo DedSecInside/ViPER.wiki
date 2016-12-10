@@ -1,0 +1,1 @@
+Before contributing to ViPER make sure you have set-up the development environment. If no, feel free to take a look [here](https://github.com/DedSecInside/ViPER/wiki/Building-the-App-Locally)
